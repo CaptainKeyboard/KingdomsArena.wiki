@@ -1,4 +1,4 @@
-## JSON
+[Home](Home)
 
 JSON is a file format designed to be human-readable and easy to understand. It is tree-structured and uses a attribute-value priniple, meaning: Each entry has a attribute and a value. Curly brackets, **{** and **}**, indicate that it's a JSON object. JSON objects can have multiple attribute-value pairs. The value can also be a list of values, marked with square brackets, **[** and **]**. These JSON files will be read and inserted at the startup of the server/the plugin.<br>
 ```
