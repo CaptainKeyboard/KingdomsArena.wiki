@@ -1,0 +1,3 @@
+Welcome to the Kingdoms Arena wiki!
+
+This wiki will tell you all you need to know about this project, whether you are a server administrator, a player or a developer yourself.
