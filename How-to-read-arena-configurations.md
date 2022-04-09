@@ -1,12 +1,14 @@
-[Home](Home)
+### [Home/](Home)How to read arena configurations
 
-JSON is a file format designed to be human-readable and easy to understand. It is tree-structured and uses a attribute-value priniple, meaning: Each entry has a attribute and a value. Curly brackets, **{** and **}**, indicate that it's a JSON object. JSON objects can have multiple attribute-value pairs. The value can also be a list of values, marked with square brackets, **[** and **]**. These JSON files will be read and inserted at the startup of the server/the plugin.<br>
+Kingdoms Arena uses a specially modified version of HJSON, a object notation system used for configurations. HJSON is a user interface for JSON.
+
+HJSON has a file format designed to be human-readable and easy to understand. It is tree-structured and uses a key-value principle, meaning: Each entry has a key and a value. Curly brackets, **{** and **}**, indicate that it's a JSON object. JSON objects can have multiple key-value pairs. The value can also be a list of values, marked with square brackets, **[** and **]**. These JSON files will be read and inserted at the startup of the server/the plugin.<br>
 ```
 {
-  "attribute": "value",
+  "key1": "value1",
   "object":
   {
-    "attribute2": "value2",
+    "key2": "value2",
     "pi": 3.14,
     ...
   },
@@ -25,6 +27,6 @@ JSON is a file format designed to be human-readable and easy to understand. It i
 ```
 `... means that more entries could be added`
 
-The example above shows a JSON object that contains three entries named: "attribute", "object" and "array". Each attribute has a value. The first entry has the attribute "attribute" and the value "value". A value encased by double quotes indicates that the value is a text. The attribute "pi", which is inside "object", has a floating point number as value. Numbers must not be encased by double quotes! JSON objects and arrays can contain multiple values. A entry must be ended with a comma if more entries follow.
+The example above shows a JSON object that contains three entries named: "key1", "object" and "array". Each key has a value. The first entry has the key "key1" and the value "value1". A value encased by double quotes indicates that the value is a text. The key "pi", which is inside "object", has a floating point number as value. Numbers must not be encased by double quotes! JSON objects and arrays can contain multiple values. A entry must be ended with a comma if more entries follow.
 
-_**Difference of a JSON object and array:** JSON objects contain attribute-value pairs while arrays only contain values._
+_**Difference of a JSON object and array:** JSON objects contain key-value pairs while arrays only contain values._
